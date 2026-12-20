@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+videogen/runs/
+imggen/runs/
+_deps/
