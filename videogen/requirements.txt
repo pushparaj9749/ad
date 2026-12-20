@@ -1,0 +1,7 @@
+jax>=0.4.30
+jaxlib>=0.4.30
+numpy>=1.26
+optax>=0.2.3
+pillow>=10.0
+imageio>=2.34
+imageio-ffmpeg>=0.5.1
